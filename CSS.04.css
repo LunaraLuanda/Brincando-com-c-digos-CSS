@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    color: #2b2d42;
+    font-size: 32px;
+}
+
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #2b2d42;
+}
+
+section{
+    color: #202c9e;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+nav{
+    display: flex;
+    gap: 12px;
+}
